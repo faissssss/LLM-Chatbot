@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Tracker</title>
+</head>
+<body>
+    <h1>Financial Summary</h1>
+    <h2>Total Income: ${{ total_income }}</h2>
+    <h2>Total Expenses: ${{ total_expenses }}</h2>
+    <h3>Balance: ${{ balance }}</h3>
+
+    <a href="{{ url_for('add_transaction') }}">Add Transaction</a>
+    <a href="{{ url_for('view_transactions') }}">View All Transactions</a>
+</body>
+</html>
