@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Transactions</title>
+</head>
+<body>
+    <h1>All Transactions</h1>
+    <h2>Income</h2>
+    <ul>
+        {% for item in transactions.income %}
+        <li>{{ item.category }}: ${{ item.amount }}</li>
+        {% endfor %}
+    </ul>
+    <h2>Expenses</h2>
+    <ul>
+        {% for item in transactions.expenses %}
+        <li>{{ item.category }}: ${{ item.amount }}</li>
+        {% endfor %}
+    </ul>
+    <a href="{{ url_for('index') }}">Back to Summary</a>
+</body>
+</html>
